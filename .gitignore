@@ -1,0 +1,16 @@
+# Database credentials
+/config/database.php
+/.env
+/config/.env
+
+# Private Database backups
+*.sql
+
+# Logs and temporary files
+*.log
+/logs/
+tmp/
+
+# Dependencies
+/vendor/
+/troubleshooting/
